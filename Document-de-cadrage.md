@@ -46,14 +46,14 @@ En 2018, l'État et les quatre opérateurs mobiles ont signé le **New Deal mobi
 | **ANFR – Cartoradio** ([cartoradio.fr](https://www.cartoradio.fr)) | Localisation exhaustive des antennes et de leurs technologies. | Outil de consultation point par point ; pas de vue d'ensemble ni de lecture temporelle. |
 | **Gapminder / Hans Rosling** (*Trendalyzer*) | L'animation dans le temps rend une évolution lisible et marquante. | Le mouvement seul ne permet pas une lecture précise : nous ajoutons une courbe synchronisée et un curseur manipulable. |
 | **Shneiderman (1996), *The Eyes Have It*** | Le mantra *overview first, zoom and filter, then details on demand* structure tout notre parcours. | Principe général, à adapter : nous l'appliquons avec des vues liées (carte ↔ nuage de points ↔ détail). |
-| **Bostock, Ogievetsky, Heer (2011), *D3: Data-Driven Documents*** | Base technique de nos visualisations : liaison données–DOM, transitions, projections. | – (référence technique) |
+| **Bostock, Ogievetsky, Heer (2011), *D3: Data-Driven Documents*** | Base technique de nos visualisations : liaison données–DOM, transitions, projections. | Référence technique qu'on utilisera |
 
 ## 5. Organisation du groupe
 
 > À compléter par le groupe.
 
-- **Communication** : *(ex. : groupe Discord / WhatsApp pour l'échange rapide, issues GitHub pour suivre les tâches, pull requests pour la relecture du code)*
-- **Sessions de travail hors séances** : *(ex. : une session par semaine, le … de … h à … h, jusqu'à la soutenance du …)*
+- **Communication** : *sur le groupe Discord*
+- **Sessions de travail hors séances** : *Une session par semaine dès qu'on a un créneau libre commun*
 - **Répartition des rôles** (non exclusifs, chacun contribue au code et à la conception) :
 
 | Rôle | Responsable principal | Exemples de tâches |
@@ -64,8 +64,7 @@ En 2018, l'État et les quatre opérateurs mobiles ont signé le **New Deal mobi
 | Documentation | … | README, wiki, méthode et limites, préparation de la soutenance |
 
 ## 6. Esquisses initiales
-
-> Ajouter ici les photos des esquisses papier et/ou les captures des prototypes.
+Dans le dossiers esquisses/
 
 Le parcours est découpé en trois pages, du général au particulier :
 
